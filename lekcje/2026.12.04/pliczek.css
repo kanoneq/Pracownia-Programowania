@@ -1,0 +1,11 @@
+
+            div{
+                display: flex;
+                justify-content: end;
+            }
+            
+            img{
+                opacity: 50%;
+                transform:rotate(90deg); /* tak sie robi rotate w CSSie */
+            }
+        
